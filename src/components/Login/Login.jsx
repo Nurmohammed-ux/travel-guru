@@ -1,36 +1,83 @@
+import { useContext, useState } from "react";
+import { FaEye, FaEyeSlash } from "react-icons/fa";
 import { Link } from "react-router";
+import { AuthContext } from "../../Context/AuthContext";
 
 const Login = () => {
+  const { signInUser } = useContext(AuthContext);
+  const [showPassword, setShowPassword] = useState(false);
+  const [error, setError] = useState("");
+
+  const handleLogin = (event) => {
+    event.preventDefault();
+    const form = event.target;
+    const email = form.email.value;
+    const password = form.password.value;
+    const remember = form.rememberMe.checked;
+    console.log(email, password, remember);
+
+    setError("");
+
+    signInUser(email, password)
+      .then((result) => console.log(result.user))
+      .catch((error) => {
+        console.log(error.message);
+        setError(error.message);
+      });
+  };
+
   return (
-    <div className="card bg-base-100 border border-gray-300 mt-5 w-full max-w-lg px-14 py-9 shadow-2xl rounded-sm">
+    <div className="card bg-base-100 border border-gray-300 mt-5 w-full max-w-lg px-6 md:px-14 py-9 shadow-2xl rounded-sm">
       <div className="card-body">
         <h1 className="text-3xl font-bold mb-6">Login</h1>
-        <form>
+        <form onSubmit={handleLogin}>
           <fieldset className="flex flex-col space-y-6">
             {/* Email */}
             <input
               type="email"
+              name="email"
               placeholder="Username or Email"
               className="border-b-2 border-gray-400 font-medium focus:outline-none py-2 bg-transparent"
             />
             {/* Password */}
-            <input
-              type="password"
-              placeholder="Password"
-              className="border-b-2 border-gray-400 font-medium focus:outline-none py-2 bg-transparent"
-            />
+            <div className="relative">
+              <input
+                type={showPassword ? "text" : "password"}
+                name="password"
+                placeholder="Password"
+                required
+                className="w-full border-b-2 border-gray-400 font-medium focus:outline-none py-2 bg-transparent pr-10"
+              />
+
+              {/* Toggle Button */}
+              <button
+                type="button"
+                onClick={(e) => {
+                  e.preventDefault();
+                  setShowPassword(!showPassword);
+                }}
+                className="absolute right-0 top-1/2 -translate-y-1/2 text-gray-500"
+              >
+                {showPassword ? <FaEyeSlash /> : <FaEye />}
+              </button>
+            </div>
             {/* Checkbox + Forgot */}
-            <div className="flex items-center justify-between text-base font-medium mt-2">
+            <div className="flex flex-col md:flex-row gap-3 md:gap-0 items-center justify-between text-base font-medium mt-2">
               {/* Checkbox */}
               <label className="flex items-center gap-2 cursor-pointer">
-                <input type="checkbox" className="accent-[#F9A51A]" />
+                <input
+                  name="rememberMe"
+                  type="checkbox"
+                  className="accent-[#F9A51A]"
+                />
                 Remember Me
               </label>
               {/* Forgot Password */}
               <Link className="text-[#F9A51A] underline">Forgot Password?</Link>
             </div>
-            {/* Login Button (same as navbar) */}
+            {/* Login Button */}
             <button
+              type="submit"
               className="mt-4 px-7 py-3 rounded-sm bg-[#F9A51A] 
                          hover:bg-white hover:border hover:border-[#F9A51A] 
                          text-black font-bold transition-all"
@@ -40,8 +87,13 @@ const Login = () => {
           </fieldset>
           <p className="text-center py-4">
             Don't have an account?{" "}
-            <Link to={"/auth/register"} className="text-[#F9A51A] underline">Create an account</Link>
+            <Link to={"/auth/register"} className="text-[#F9A51A] underline">
+              Create an account
+            </Link>
           </p>
+          {error && (
+            <p className="text-red-500 text-sm mt-2 text-center">{error}</p>
+          )}
         </form>
       </div>
     </div>

@@ -5,7 +5,7 @@ const Booking = () => {
   const { places, active } = useOutletContext();
   const activePlace = places[active];
   const { name, description } = activePlace;
-  console.log(activePlace, places);
+  // console.log(activePlace, places);
 
   return (
     <div className="relative md:px-10 lg:px-0 pt-16 lg:pt-40 pb-6">
@@ -62,7 +62,7 @@ const Booking = () => {
           </button>
         </div>
       </div>
-      <Link to="/" className="absolute top-408 md:top-280 lg:top-190 md:left-21 lg:left-0 text-[#F9A51A]">
+      <Link to="/" className="absolute bottom-4 lg:top-190 md:left-21 lg:left-0 text-[#F9A51A]">
         <FaLongArrowAltLeft size={28} />
       </Link>
     </div>

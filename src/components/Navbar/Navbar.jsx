@@ -1,7 +1,11 @@
 import { Link, NavLink } from "react-router";
 import logo from "../../assets/logo.png";
+import { useContext } from "react";
+import { AuthContext } from "../../Context/AuthContext";
 
 const Navbar = ({ showSearch = true, darkLogo = false }) => {
+  const { user, logOut } = useContext(AuthContext);
+  // console.log(user);
   const navLinks = [
     { name: "News", path: "/news" },
     { name: "Destination", path: `/` },
@@ -41,8 +45,19 @@ const Navbar = ({ showSearch = true, darkLogo = false }) => {
   //   </>
   // );
 
+  const handleLogOut = () => {
+    logOut()
+      .then(() => {
+        // Sign-out successful.
+      })
+      .catch((error) => {
+        // An error happened.
+        console.log(error.message);
+      });
+  };
+
   return (
-    <nav className="flex flex-col gap-5 md:flex-row md:gap-0 justify-between items-center pt-9.5">
+    <nav className="flex flex-col gap-5 md:flex-row md:gap-0 px-4 md:px-0 justify-between items-center pt-9.5">
       <div className="nav-left md:mr-12">
         <img
           onClick={() => document.getElementById("my_modal_3").showModal()}
@@ -86,12 +101,21 @@ const Navbar = ({ showSearch = true, darkLogo = false }) => {
             ))}
           </ul>
         </div>
-        <Link
-          to={"/auth/login"}
-          className="btn px-7 py-2 rounded-sm bg-[#F9A51A] hover:bg-white hover:border hover:border-[#F9A51A] text-black font-bold"
-        >
-          Login
-        </Link>
+        {user ? (
+          <button
+            onClick={handleLogOut}
+            className="btn px-7 py-2 rounded-sm bg-[#F9A51A] hover:bg-white hover:border hover:border-[#F9A51A] text-black font-bold"
+          >
+            Log Out
+          </button>
+        ) : (
+          <Link
+            to={"/auth/login"}
+            className="btn px-7 py-2 rounded-sm bg-[#F9A51A] hover:bg-white hover:border hover:border-[#F9A51A] text-black font-bold"
+          >
+            Login
+          </Link>
+        )}
       </div>
       <dialog
         id="my_modal_3"
