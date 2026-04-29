@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Cox's Bazar",
+    "slug": "cox-bazar",
+    "location": "Chattogram",
+    "image": "https://i.ibb.co.com/q3C8gv8k/Rectangle-1.png",
+    "heroImage": "https://i.ibb.co/cox-bg.jpg",
+    "shortDescription": "World’s longest natural sea beach.",
+    "description": "Cox's Bazar is the most famous tourist destination in Bangladesh, known for having the longest uninterrupted natural sandy sea beach in the world, stretching over 120 kilometers along the Bay of Bengal. The area offers breathtaking views of sunrise and sunset over the ocean, attracting both local and international tourists throughout the year. Visitors can enjoy activities such as beach walking, swimming, surfing, and seafood tasting. Nearby attractions include Himchari National Park, Inani Beach, and Saint Martin’s Island. The region also reflects a mix of local culture, tribal communities, and coastal lifestyles, making it a diverse travel experience. With modern hotels, resorts, and improved transportation, Cox’s Bazar has become the center of Bangladesh’s tourism industry and continues to grow rapidly.",
+    "highlights": [
+      "Longest sea beach",
+      "Sunset views",
+      "Marine drive",
+      "Seafood"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Sreemangal",
+    "slug": "sreemangal",
+    "location": "Sylhet",
+    "image": "https://i.ibb.co.com/4RBDHpSS/Sreemongol.png",
+    "heroImage": "https://i.ibb.co/sreemangal-bg.jpg",
+    "shortDescription": "The tea capital of Bangladesh.",
+    "description": "Sreemangal, often referred to as the tea capital of Bangladesh, is a serene destination surrounded by lush green tea gardens and rolling hills. Located in the Sylhet division, it is known for its peaceful atmosphere and natural beauty. Visitors can explore miles of tea estates, walk through forest trails, and experience unique attractions such as Lawachara National Park, which is home to rare wildlife including hoolock gibbons. The area is also famous for its seven-layer tea, a colorful and flavorful beverage that has become a symbol of the region. Sreemangal offers eco-tourism experiences, tribal villages, and rich biodiversity, making it ideal for nature lovers and photographers. Its calm environment provides a refreshing escape from busy city life.",
+    "highlights": [
+      "Tea gardens",
+      "Seven-layer tea",
+      "Lawachara forest",
+      "Eco tourism"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Sundarbans",
+    "slug": "sundarbans",
+    "location": "Khulna",
+    "image": "https://i.ibb.co.com/GQnwJsRF/sundorbon.png",
+    "heroImage": "https://i.ibb.co/sundarban-bg.jpg",
+    "shortDescription": "Largest mangrove forest and home of Royal Bengal Tiger.",
+    "description": "The Sundarbans is the largest mangrove forest in the world and a UNESCO World Heritage Site, located in the southern part of Bangladesh. It is famous for being the natural habitat of the Royal Bengal Tiger, along with diverse wildlife such as deer, crocodiles, and numerous bird species. The forest is crisscrossed by a network of rivers, tidal waterways, and small islands, creating a unique ecosystem. Visitors can explore the area by boat, enjoying the natural beauty and tranquility while spotting wildlife. The Sundarbans also play a crucial role in protecting coastal regions from storms and erosion. Its rich biodiversity, scenic landscapes, and ecological importance make it one of the most valuable natural treasures in Bangladesh.",
+    "highlights": [
+      "Royal Bengal Tiger",
+      "Mangrove forest",
+      "Boat safari",
+      "Wildlife"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Lalbagh Fort",
+    "slug": "lalbagh-fort",
+    "location": "Dhaka",
+    "image": "https://i.ibb.co.com/1fxYDX9P/Lalbagh-Fort.webp",
+    "heroImage": "https://i.ibb.co/lalbagh-bg.jpg",
+    "shortDescription": "Historic Mughal fort in Old Dhaka.",
+    "description": "Lalbagh Fort is a significant historical monument located in Old Dhaka, representing the rich Mughal heritage of Bangladesh. Construction of the fort began in 1678 under Prince Muhammad Azam, but it remained unfinished. The complex includes several notable structures such as the tomb of Pari Bibi, a mosque, and a museum that houses various historical artifacts. The fort is surrounded by well-maintained gardens and pathways, making it a popular destination for both tourists and locals. Its architecture reflects the elegance and design principles of the Mughal era. Lalbagh Fort offers a glimpse into the political and cultural history of the region and remains one of the most visited historical sites in Dhaka.",
+    "highlights": [
+      "Mughal architecture",
+      "Historic museum",
+      "Pari Bibi tomb",
+      "Gardens"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Somapura Mahavihara",
+    "slug": "somapura-mahavihara",
+    "location": "Naogaon",
+    "image": "https://i.ibb.co.com/G4MGJW09/sompur.jpg",
+    "heroImage": "https://i.ibb.co/paharpur-bg.jpg",
+    "shortDescription": "Ancient Buddhist monastery and UNESCO site.",
+    "description": "Somapura Mahavihara, located in Paharpur, is one of the most important archaeological sites in South Asia and a UNESCO World Heritage Site. Built during the Pala Empire in the 8th century, it served as a major center for Buddhist learning and culture. The monastery complex is one of the largest of its kind and features a unique architectural design with a central shrine surrounded by numerous monastic cells. The site reflects the influence of Buddhist architecture across Asia, including regions such as Myanmar and Indonesia. Today, it stands as a symbol of the rich cultural and religious history of Bangladesh. Visitors can explore the ruins, museum, and surrounding landscapes, gaining insight into ancient civilization and heritage.",
+    "highlights": [
+      "UNESCO heritage",
+      "Buddhist monastery",
+      "Ancient ruins",
+      "Archaeology"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Sajek Valley",
+    "slug": "sajek-valley",
+    "location": "Rangamati",
+    "image": "https://i.ibb.co.com/WvPf8j6L/Sajek.png",
+    "heroImage": "https://i.ibb.co/sajek-bg.jpg",
+    "shortDescription": "The queen of hills with clouds under your feet.",
+    "description": "Sajek Valley is one of the most breathtaking tourist destinations in Bangladesh, located in the Rangamati district within the Chittagong Hill Tracts. Often referred to as the ‘Queen of Hills,’ Sajek is famous for its stunning landscapes, rolling hills, and the magical experience of clouds floating below eye level. The journey to Sajek itself is an adventure, passing through scenic roads, forests, and tribal villages. Visitors can enjoy panoramic views from Konglak Hill, the highest point in Sajek, especially during sunrise and sunset when the sky blends beautifully with the sea of clouds. The valley is also home to indigenous communities such as the Chakma and Marma, offering a glimpse into unique cultures and traditions. With its cool weather, serene environment, and natural beauty, Sajek Valley has become a must-visit destination for nature lovers and travelers seeking peace and adventure.",
+    "highlights": [
+      "Cloud view",
+      "Konglak Hill",
+      "Hill roads journey",
+      "Tribal culture"
+    ]
+  }
+]
