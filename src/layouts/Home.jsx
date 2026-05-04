@@ -8,7 +8,7 @@ const Home = () => {
   const places = useLoaderData();
   const activePlace = places[active];
   return (
-    <div className="min-h-screen container mx-auto px-10 lg:px-33.75 relative">
+    <div className="min-h-screen container mx-auto px-6 md:px-10 lg:px-33.75 relative">
       <div className="absolute inset-0  -z-10">
         <img
           src={activePlace?.image || bg}

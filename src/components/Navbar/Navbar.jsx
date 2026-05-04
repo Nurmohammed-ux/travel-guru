@@ -60,7 +60,11 @@ const Navbar = ({ showSearch = true, darkLogo = false }) => {
     <nav className="flex flex-col gap-5 md:flex-row md:gap-0 px-4 md:px-0 justify-between items-center pt-9.5">
       <div className="nav-left md:mr-12">
         <img
-          onClick={() => document.getElementById("my_modal_3").showModal()}
+          onClick={() => {
+            if (window.innerWidth < 1024) {
+              document.getElementById("my_modal_3").showModal();
+            }
+          }}
           className={`h-14 w-30 ${darkLogo ? "" : "invert"}`}
           src={logo}
           alt="Logo"
@@ -94,7 +98,7 @@ const Navbar = ({ showSearch = true, darkLogo = false }) => {
                 to={link.path}
                 key={index}
                 className={`px-5 py-2 rounded-lg font-bold text-base hover:text-[#F9A51A] font-syne
-                          ${darkLogo ? "text-black" : "text-white"} transition-all`}
+                            ${darkLogo ? "text-black" : "text-white"} transition-all`}
               >
                 {link.name}
               </NavLink>
@@ -117,24 +121,21 @@ const Navbar = ({ showSearch = true, darkLogo = false }) => {
           </Link>
         )}
       </div>
-      <dialog
-        id="my_modal_3"
-        className="modal absolute left-32 top-24 rounded-sm"
-      >
-        <div className="modal-box pl-2 pr-8">
+      <dialog id="my_modal_3" className="modal absolute left-34 top-24 rounded-sm lg:hidden">
+        <div className="modal-box">
           <form method="dialog">
-            {/* if there is a button in form, it will close the modal */}
-            <button className="btn btn-sm btn-circle p-2 btn-ghost absolute right-4 top-3 font-semibold">
+            <button className="btn btn-sm btn-circle absolute right-4 top-3">
               ✕
             </button>
           </form>
-          <ul className="flex flex-col lg:hidden space-y-3 my-6 ">
+
+          <ul className="flex flex-col space-y-3 px-4 pb-4 mt-6">
             {navLinks.map((link, index) => (
               <NavLink
-                to={link.path}
                 key={index}
-                className={`px-5 py-2 rounded-lg font-bold text-base hover:text-[#F9A51A] font-syne
-                          ${darkLogo ? "text-black" : "text-white"} transition-all`}
+                to={link.path}
+                onClick={() => document.getElementById("my_modal_3").close()}
+                className="px-5 py-2 font-bold text-black hover:text-[#F9A51A]"
               >
                 {link.name}
               </NavLink>

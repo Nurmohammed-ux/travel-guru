@@ -5,6 +5,7 @@ import Hero from "../components/Hero/Hero";
 import Auth from "../layouts/Auth";
 import Login from "../components/Login/Login";
 import Register from "../components/Register/Register";
+import PrivateRoute from "./PrivateRoute";
 
 const loadingUI = (
   <div className="flex justify-center items-center h-screen text-4xl font-bold">
@@ -27,7 +28,11 @@ const router = createBrowserRouter([
       },
       {
         path: "booking/:id",
-        element: <Booking />,
+        element: (
+          <PrivateRoute>
+            <Booking />
+          </PrivateRoute>
+        ),
         // Note: loaders here would trigger this fallback
       },
     ],

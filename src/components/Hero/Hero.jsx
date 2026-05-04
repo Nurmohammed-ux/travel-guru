@@ -26,7 +26,7 @@ const Hero = () => {
   };
 
   return (
-    <div className="mt-37.5 bg-cover bg-center relative flex items-center">
+    <div className="mt-12 md:mt-37.5 bg-cover bg-center relative flex items-center">
       {/* Content */}
       <div className="relative z-10 w-full pb-16  grid lg:grid-cols-12 gap-8 lg:gap-16 items-center justify-between">
         {/* LEFT TEXT */}
